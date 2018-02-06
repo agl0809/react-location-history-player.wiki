@@ -1,6 +1,7 @@
-**google-map-react**<br>
-Add Support For Heatmap [link](https://github.com/istarkov/google-map-react/issues/122)
+## React Components
+[google-map-react](https://github.com/istarkov/google-map-react/issues/122)
 
-**HeatmapLayer Class**<br>
-google.maps.visualization.HeatmapLayer [link](https://developers.google.com/maps/documentation/javascript/reference#HeatmapLayerOptions)
+## Google APIs
+[HeatmapLayer Class](https://developers.google.com/maps/documentation/javascript/reference#HeatmapLayerOptions)
+
 
