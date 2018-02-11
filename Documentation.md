@@ -50,8 +50,10 @@ It correctly bundles React in production mode and optimizes the build for the be
 The build is minified and the file names include the hashes.
 
 ## Third party links
-[react](https://github.com/facebook/react)<br>
+[react](https://github.com/facebook/react)
+
 [google-map-react](https://github.com/istarkov/google-map-react)
+
 [google map heatmaplayer](https://developers.google.com/maps/documentation/javascript/heatmaplayer)
 
 ## Scaffolding
