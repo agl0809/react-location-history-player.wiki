@@ -5,7 +5,7 @@
   - [npm test](#npm-test)
   - [npm run build](#npm-run-build)
   - [npm run eject](#npm-run-eject)
-- [Material UI integration](#material-ui-integration)
+- [Material-UI integration](#material-ui-integration)
 - [Third party](#third-party)  
 - [Scaffolding](#scaffolding)
 
@@ -50,7 +50,7 @@ Builds the app for production to the `build` folder.
 It correctly bundles React in production mode and optimizes the build for the best performance.<br>
 The build is minified and the file names include the hashes.
 
-## Material UI integration
+## Material-UI integration
 ### Installation
 Adding latest version using CLI in the project
 ```
