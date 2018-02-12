@@ -1,3 +1,5 @@
+## Testing react components 
+### Links
 
 [ReactTestUtils](https://reactjs.org/docs/test-utils.html) <br>
 Makes it easy to test React components in the testing framework of your choice. At Facebook we use Jest for painless JavaScript testing.
