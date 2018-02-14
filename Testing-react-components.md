@@ -20,7 +20,7 @@ You can use
 [Jest’s snapshot testing feature](https://facebook.github.io/jest/blog/2016/07/27/jest-14.html) 
 to automatically save a copy of the JSON tree to a file and check in your tests that it hasn’t changed.
 ```javascript
-const renderer = TestRenderer.create(<LocationHistoryMap zoom={GM_ZOOM}/>);
+const renderer = TestRenderer.create(<LocationHistoryMap/>);
 
 renderer.toJSON();
 ```
