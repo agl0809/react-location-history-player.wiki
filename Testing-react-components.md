@@ -1,6 +1,13 @@
 ## Testing react components 
 
 ### Test Renderer
+
+#### Installing
+```shell
+ npm i --save-dev react-test-renderer
+```
+
+#### Usage
 ```javascript
 import TestRenderer from 'react-test-renderer';
 ```
@@ -8,7 +15,9 @@ Provides a React renderer that can be used to render React components to pure Ja
 
 This package makes it easy to grab a snapshot of the platform view hierarchy (similar to a DOM tree) rendered by a React DOM or React Native component without using a browser or jsdom.
 
-You can use Jest’s snapshot testing feature to automatically save a copy of the JSON tree to a file and check in your tests that it hasn’t changed.
+You can use 
+[Jest’s snapshot testing feature](https://facebook.github.io/jest/blog/2016/07/27/jest-14.html) 
+to automatically save a copy of the JSON tree to a file and check in your tests that it hasn’t changed.
 ```javascript
 ```
 
@@ -17,8 +26,8 @@ You can also traverse the output to find specific nodes and make assertions abou
 ```
 
 ### Links
-
-[ReactTestUtils](https://reactjs.org/docs/test-utils.html) <br>
+react-test-renderer 
+[ReactTestjs.org/docs/test-utils.html) <br>
 Makes it easy to test React components in the testing framework of your choice. At Facebook we use Jest for painless JavaScript testing.
 
 [Testing React apps with Jest](https://facebook.github.io/jest/docs/en/tutorial-react.html#content)
