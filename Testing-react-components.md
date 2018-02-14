@@ -2,6 +2,10 @@
 
 ### Test Renderer
 
+Provides a React renderer that can be used to render React components to pure JavaScript objects, without depending on the DOM.
+
+This package makes it easy to grab a snapshot of the platform view hierarchy (similar to a DOM tree) rendered by a React DOM or React Native component without using a browser or jsdom.
+
 #### Installing
 ```shell
  npm i --save-dev react-test-renderer
@@ -11,9 +15,6 @@
 ```javascript
 import TestRenderer from 'react-test-renderer';
 ```
-Provides a React renderer that can be used to render React components to pure JavaScript objects, without depending on the DOM.
-
-This package makes it easy to grab a snapshot of the platform view hierarchy (similar to a DOM tree) rendered by a React DOM or React Native component without using a browser or jsdom.
 
 You can use 
 [Jest’s snapshot testing feature](https://facebook.github.io/jest/blog/2016/07/27/jest-14.html) 
@@ -26,6 +27,7 @@ renderer.toJSON();
 You can also traverse the output to find specific nodes and make assertions about them.
 
 ```javascript
+import TestRenderer from 'react-test-renderer';
 import LocationHistoryMap from 'components/LocationHistoryMap';
 import GoogleMap from 'google-map-react';
 
