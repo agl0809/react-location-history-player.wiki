@@ -31,9 +31,16 @@ const renderer = TestRenderer.create(<LocationHistoryMap
 
 renderer.toJSON();
 ```
-
 You can also traverse the output to find specific nodes and make assertions about them.
+
 ```javascript
+import LocationHistoryMap from 'components/LocationHistoryMap';
+import GoogleMap from 'google-map-react';
+
+const renderer = TestRenderer.create(<LocationHistoryMap />);
+const instance = renderer.root;
+
+expect(instance.findByType(GoogleMap).props.defaultZoom).toBe(13);
 ```
 
 ### Links
