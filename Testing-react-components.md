@@ -41,6 +41,6 @@ expect(instance.findByType(GoogleMap).props.defaultZoom).toBe(13);
 #### react-test-renderer  | [React doc](https://reactjs.org/docs/test-renderer.html) | [npm](https://www.npmjs.com/package/react-test-renderer) | [github](https://github.com/facebook/react/tree/master/packages/react-test-renderer)
 
 #### ReactTestUtils | [React doc](https://reactjs.org/docs/test-utils.html) | 
-Makes it easy to test React components in the testing framework of your choice. At Facebook we use Jest for painless JavaScript testing.
+Makes it easy to test React components in the testing framework of your choice.
 
 [Testing React apps with Jest](https://facebook.github.io/jest/docs/en/tutorial-react.html#content)
