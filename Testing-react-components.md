@@ -16,23 +16,18 @@ Shallow rendering lets you **render a component “one level deep”**. The chil
 import ShallowRenderer from 'react-test-renderer/shallow';
 import LocationHistoryMap from 'components/LocationHistoryMap';
 import GoogleMap from 'google-map-react';
+//...
 
-    const renderer = new ShallowRenderer();
+const GM_ZOOM = 1;
+const renderer = new ShallowRenderer();
 
-    renderer.render(<LocationHistoryMap
-      zoom={GM_ZOOM}
-      centerLat={GM_CENTER_LAT}
-      centerLng={GM_CENTER_LNG}
-      gmKey={GM_KEY}
-      language={GM_LANGUAGE}
-      region={GM_REGION}
-      libraries={GM_VISUALIZATION}
-      coordinates={coordinates}/>);
+renderer.render(<LocationHistoryMap zoom={GM_ZOOM}/>);
 
-    const result = renderer.getRenderOutput();
+const result = renderer.getRenderOutput();
 
-    expect(result.type).toBe(GoogleMap);
-    expect(result.props.defaultZoom).toBe(GM_ZOOM);
+expect(result.props.className).toBe('map');
+expect(result.props.children.type).toBe(GoogleMap);
+expect(result.props.children.props.defaultZoom).toBe(GM_ZOOM);
 ```
 
 ### Test Renderer
