@@ -1,6 +1,40 @@
 ## Testing react components 
 
+### Shadow Renderer
+[React Doc](https://reactjs.org/docs/shallow-renderer.html)
+
+Shallow rendering lets you **render a component “one level deep”**. The child components are not instantiated or rendered. This does not require a DOM.
+
+
+#### Installing
+```shell
+ npm i --save-dev react-test-renderer
+```
+
+#### Usage
+```javascript
+import ShallowRenderer from 'react-test-renderer/shallow';
+
+    const renderer = new ShallowRenderer();
+
+    renderer.render(<LocationHistoryMap
+      zoom={GM_ZOOM}
+      centerLat={GM_CENTER_LAT}
+      centerLng={GM_CENTER_LNG}
+      gmKey={GM_KEY}
+      language={GM_LANGUAGE}
+      region={GM_REGION}
+      libraries={GM_VISUALIZATION}
+      coordinates={coordinates}/>);
+
+    const result = renderer.getRenderOutput();
+
+    expect(result.type).toBe(GoogleMap);
+    expect(result.props.defaultZoom).toBe(GM_ZOOM);
+```
+
 ### Test Renderer
+[React doc](https://reactjs.org/docs/test-renderer.html) | [npm](https://www.npmjs.com/package/react-test-renderer) | [github](https://github.com/facebook/react/tree/master/packages/react-test-renderer)
 
 Provides a React renderer that can be used to render React components to pure JavaScript objects, without depending on the DOM.
 
@@ -38,8 +72,6 @@ expect(instance.findByType(GoogleMap).props.defaultZoom).toBe(13);
 ```
 
 ### Links
-#### react-test-renderer  | [React doc](https://reactjs.org/docs/test-renderer.html) | [npm](https://www.npmjs.com/package/react-test-renderer) | [github](https://github.com/facebook/react/tree/master/packages/react-test-renderer)
-
 #### ReactTestUtils | [React doc](https://reactjs.org/docs/test-utils.html) | 
 Makes it easy to test React components in the testing framework of your choice.
 
