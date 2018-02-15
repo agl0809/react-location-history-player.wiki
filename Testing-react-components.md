@@ -14,6 +14,8 @@ Shallow rendering lets you **render a component “one level deep”**. The chil
 #### Usage
 ```javascript
 import ShallowRenderer from 'react-test-renderer/shallow';
+import LocationHistoryMap from 'components/LocationHistoryMap';
+import GoogleMap from 'google-map-react';
 
     const renderer = new ShallowRenderer();
 
