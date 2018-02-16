@@ -8,9 +8,12 @@ heroku create $APP_NAME --buildpack https://github.com/mars/create-react-app-bui
 ```
 
 ### Usage
-Use commands to running deploy process. Then the browser will show the app.
-
+Running deploy process. 
 ```shell
 git push heroku master
-heroku open
+```
+
+The browser will show the app hosted by Heroku.
+```shell
+git push heroku master
 ```
