@@ -15,5 +15,5 @@ git push heroku master
 
 The browser will show the app hosted by Heroku.
 ```shell
-git push heroku master
+heroku open
 ```
