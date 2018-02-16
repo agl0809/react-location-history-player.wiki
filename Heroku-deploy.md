@@ -11,7 +11,7 @@ Creating a new heroku app using [create-react-app-buildpack](https://github.com/
 heroku create $APP_NAME --buildpack https://github.com/mars/create-react-app-buildpack.git
 ```
 
-### Updating heroku app
+### Update the heroku app
 Running deploy process. 
 ```shell
 git push heroku master
