@@ -34,6 +34,7 @@ module.exports = {
     'prettier/prettier': ['error', {
       'singleQuote': true
     }],
+  'react/jsx-filename-extension': [1, { 'extensions': ['.js', '.jsx'] }]
   },
   'parserOptions': {
     'ecmaFeatures': {
