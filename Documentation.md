@@ -83,19 +83,6 @@ Material-UI was designed with the [Roboto](https://fonts.google.com/?selection.f
     </script>
 ```
 
-### Links
-**Material-ui** |
-[official site](http://www.material-ui.com/) |
-[github repository](http://www.material-ui.com/) |
-[npm package](https://www.npmjs.com/package/material-ui) |<br>
-React components that implement Google's Material Design
-
-**Material Design** |
-[official site](https://material.io) |
-[guidelines](https://material.io/guidelines/) |<br>
-Material Design is a unified system that combines theory, resources, and tools for crafting digital experiences.
-
-
 
 ## Scaffolding
 [create-react-app](https://github.com/facebook/create-react-app)
