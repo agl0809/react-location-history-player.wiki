@@ -1,4 +1,4 @@
-## Testing react components 
+## React components Testing 
 
 ### Shadow Renderer
 [React Doc](https://reactjs.org/docs/shallow-renderer.html)
