@@ -1,4 +1,4 @@
-## Heroku Continuous Integration
+## Heroku
 
 ### Installation
 The [Heroku Command Line Interface](https://devcenter.heroku.com/articles/heroku-cli) is a tool for creating and managing Heroku apps from the command line, built with node.js and open source. 
