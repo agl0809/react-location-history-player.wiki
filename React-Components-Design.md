@@ -1,4 +1,4 @@
-## React component - Design 
+## React Components Design 
 
 ### References
 
