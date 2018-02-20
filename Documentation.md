@@ -65,29 +65,6 @@ import injectTapEventPlugin from 'react-tap-event-plugin';
 injectTapEventPlugin();
 ```
 
-#### Roboto Font
-Material-UI was designed with the [Roboto](https://fonts.google.com/?selection.family=Roboto:300,400,500) font in mind. We include it in `index.html`.
-```javascript
-    <script>
-      var WebFontConfig = {
-        google: { families: [ 'Roboto:400,300,500:latin' ] }
-      };
-      (function() {
-        var wf = document.createElement('script');
-        wf.src = 'https://ajax.googleapis.com/ajax/libs/webfont/1/webfont.js';
-        wf.type = 'text/javascript';
-        wf.async = 'true';
-        var s = document.getElementsByTagName('script')[0];
-        s.parentNode.insertBefore(wf, s);
-      })();
-    </script>
-```
-
-
-## Scaffolding
-[create-react-app](https://github.com/facebook/create-react-app)
-
-
 
 
 
