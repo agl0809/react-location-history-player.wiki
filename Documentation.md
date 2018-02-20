@@ -95,12 +95,7 @@ React components that implement Google's Material Design
 [guidelines](https://material.io/guidelines/) |<br>
 Material Design is a unified system that combines theory, resources, and tools for crafting digital experiences.
 
-## Third party 
-[react](https://github.com/facebook/react)
 
-[google-map-react](https://github.com/istarkov/google-map-react)
-
-[google map heatmaplayer](https://developers.google.com/maps/documentation/javascript/heatmaplayer)
 
 ## Scaffolding
 [create-react-app](https://github.com/facebook/create-react-app)
