@@ -1,9 +1,34 @@
+[![Build Status](https://travis-ci.org/agl0809/react-location-history-player.svg?branch=master)](https://travis-ci.org/agl0809/react-location-history-player)
+
+View [DEMO](https://react-location-history-player.herokuapp.com/)
+
 ## Installation
 ```bash
 git clone https://github.com/agl0809/react-location-history-player/
 cd react-location-history-player
 npm install
 ```
+
+## Available scripts  
+Runs the app in the development mode:
+```shell
+npm start
+```
+Open [http://localhost:3000](http://localhost:3000) to view it in the browser.<br>
+The page will reload if you make edits.You will also see any lint errors in the console.
+
+
+Launches the test runner in the interactive watch mode:
+```shell
+npm test
+```
+
+Builds the app for production to the `build` folder:
+```shell
+npm run build
+```
+It correctly bundles React in production mode and optimizes the build for the best performance.<br>
+The build is minified and the file names include the hashes.
 
 ## Settings
 There are two different ways to set up the data provided in **constants.js**<br>
@@ -20,42 +45,3 @@ Use a specific data file downloading the location history JSON file. Then move i
 export const JSON_FILE_URL = '/YOUR_FILE_NAME.json';
 ``` 
 
-## Available scripts  
-In the project directory, you can run:
-
-**npm start**<br>
-Runs the app in the development mode.
-
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.<br>
-The page will reload if you make edits.You will also see any lint errors in the console.
-
-**npm test**<br>
-Launches the test runner in the interactive watch mode.
-
-**npm run build**<br>
-Builds the app for production to the `build` folder.
-
-It correctly bundles React in production mode and optimizes the build for the best performance.<br>
-The build is minified and the file names include the hashes.
-
-## Material-UI integration
-### Installation
-Adding latest version using CLI in the project
-```
-npm install --save material-ui
-```
-#### React-Tap-Event-Plugin
-Some components use react-tap-event-plugin to listen for touch events because onClick is not fast enough.
-It's not needed for versions 0.19.0 and higher.
-```javascript
-import injectTapEventPlugin from 'react-tap-event-plugin';
- 
-injectTapEventPlugin();
-```
-
-
-
-
-
-
- 
